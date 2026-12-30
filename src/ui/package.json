@@ -46,7 +46,7 @@
     "serialize-javascript": "^6.0.2",
     "tmp": "^0.2.5",
     "vuera": "^0.2.7",
-    "webpack-dev-server": "^5.2.2",
+    "webpack-dev-server": "^5.2.6",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.2/xlsx-0.20.2.tgz"
   },
   "scripts": {
